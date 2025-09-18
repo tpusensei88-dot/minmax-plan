@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+# NetlifyのSPAリダイレクト設定（最も確実な方法）
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = true
